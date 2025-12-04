@@ -1,0 +1,47 @@
+// For format details, see https://containers.dev/implementors/json_reference/
+{
+    "name": "Python",
+    "dockerFile": "Dockerfile",
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                // ! Comments
+                "aaron-bond.better-comments", // TODO: local machine
+                // ! Dependencies
+                "fill-labs.dependi",
+                // ! Error Advisor
+                "usernamehw.errorlens",
+                // ! Spelling
+                "Cardinal90.multi-cursor-case-preserve",
+                "streetsidesoftware.code-spell-checker",
+                "streetsidesoftware.code-spell-checker-spanish",
+                // ! Theme
+                "zhuangtongfa.material-theme",
+                "pkief.material-icon-theme",
+                "mechatroner.rainbow-csv",
+                // ! Focus
+                "sirtori.indenticator",
+                "rafamel.subtle-brackets",
+                "alefragnani.Bookmarks",
+                // ! Docker
+                // "ms-vscode-remote.remote-containers",
+                "ms-azuretools.vscode-containers",
+                "ms-azuretools.vscode-docker",
+                "redhat.vscode-yaml",
+                // ! Git
+                "eamodio.gitlens",
+                "mhutchie.git-graph",
+                "donjayamanne.githistory",
+                "github.vscode-github-actions",
+// --------------------------------------------------------------------------
+                // LANGUAGE
+                // ! ERROR ADVISOR
+                "ms-python.vscode-pylance",
+                // ! AUTOCOMPLETE
+                "ms-python.python",
+                // ! PRETTY CODE
+                "charliermarsh.ruff"
+            ]
+        }
+    }
+}

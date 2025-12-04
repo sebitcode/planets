@@ -1,0 +1,17 @@
+services:
+  docs:
+    image: planets_local_docs
+    container_name: planets_local_docs
+    build:
+      context: .
+      dockerfile: ./compose/local/docs/Dockerfile
+    env_file:
+      - ./.envs/.local/.django
+    volumes:
+      - /app/.venv
+      - ./docs:/docs:z
+      - ./config:/app/config:z
+      - ./planets:/app/planets:z
+    ports:
+      - '9000:9000'
+    command: /start-docs
